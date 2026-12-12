@@ -8,7 +8,7 @@
   "style": 0,
   "use_speaker_boost": true
  },
- "duration": 31.76,
+ "duration": 34.88,
  "segments": [
   {
    "chapter": "الخبر",
@@ -44,78 +44,78 @@
     {
      "text": "امبارح",
      "hl": false,
-     "start": 1.547,
-     "end": 1.92
+     "start": 1.573,
+     "end": 2.0
     },
     {
      "text": "نموذج",
      "hl": false,
-     "start": 2.0,
-     "end": 2.4
+     "start": 2.08,
+     "end": 2.48
     },
     {
      "text": "بيشتغل",
      "hl": false,
-     "start": 2.48,
+     "start": 2.533,
      "end": 2.96
     },
     {
      "text": "على",
      "hl": false,
-     "start": 3.0,
-     "end": 3.12
+     "start": 3.02,
+     "end": 3.2
     },
     {
      "text": "طلب",
      "hl": false,
-     "start": 3.22,
-     "end": 3.52
+     "start": 3.3,
+     "end": 3.6
     },
     {
      "text": "واحد",
      "hl": false,
-     "start": 3.6,
-     "end": 3.92
+     "start": 3.696,
+     "end": 4.08
     },
     {
      "text": "أكثر",
      "hl": true,
-     "start": 4.048,
-     "end": 4.56
+     "start": 4.192,
+     "end": 4.64
     },
     {
      "text": "من",
      "hl": true,
-     "start": 4.613,
-     "end": 4.72
+     "start": 4.72,
+     "end": 4.88
     },
     {
      "text": "يوم",
      "hl": true,
-     "start": 4.78,
-     "end": 4.96
+     "start": 4.96,
+     "end": 5.2
     },
     {
      "text": "كامل.",
      "hl": true,
-     "start": 5.056,
-     "end": 5.92
+     "start": 5.296,
+     "end": 6.08
     },
     {
      "text": "اسمه",
      "hl": false,
-     "start": 6.0,
-     "end": 6.32
+     "start": 6.133,
+     "end": 6.56
     },
     {
      "text": "GPT-6.3 Astra.",
      "hl": true,
-     "start": 6.48,
+     "start": 6.667,
      "end": 8.96
     }
    ],
    "start": 0.0,
-   "end": 9.103
+   "end": 9.077
   },
   {
    "chapter": "بيسمع وبيشوف",
@@ -127,78 +127,78 @@
     {
      "text": "وصار",
      "hl": false,
-     "start": 9.253,
-     "end": 9.76
+     "start": 9.227,
+     "end": 9.68
     },
     {
      "text": "يسمع",
      "hl": true,
-     "start": 9.84,
+     "start": 9.76,
      "end": 10.16
     },
     {
      "text": "الصوت",
      "hl": true,
      "start": 10.22,
-     "end": 10.64
+     "end": 10.56
     },
     {
      "text": "ويشوف",
      "hl": true,
-     "start": 10.76,
-     "end": 11.2
+     "start": 10.64,
+     "end": 11.04
     },
     {
      "text": "الفيديو",
      "hl": true,
-     "start": 11.24,
-     "end": 11.6
+     "start": 11.1,
+     "end": 11.52
     },
     {
      "text": "مباشرة،",
      "hl": false,
-     "start": 11.696,
-     "end": 12.72
+     "start": 11.6,
+     "end": 12.64
     },
     {
      "text": "مش",
      "hl": false,
-     "start": 12.773,
+     "start": 12.72,
      "end": 12.88
     },
     {
      "text": "بس",
      "hl": false,
-     "start": 12.96,
-     "end": 13.12
+     "start": 12.987,
+     "end": 13.2
     },
     {
      "text": "يقرأ",
      "hl": false,
-     "start": 13.16,
-     "end": 13.44
+     "start": 13.28,
+     "end": 13.6
     },
     {
      "text": "نص،",
      "hl": false,
-     "start": 13.52,
-     "end": 13.76
+     "start": 13.68,
+     "end": 13.92
     },
     {
      "text": "أو",
      "hl": false,
-     "start": 13.787,
-     "end": 13.84
+     "start": 14.0,
+     "end": 14.133
     },
     {
      "text": "صور.",
      "hl": false,
-     "start": 13.94,
-     "end": 14.533
+     "start": 14.187,
+     "end": 14.48
     }
    ],
-   "start": 9.103,
-   "end": 14.75
+   "start": 9.077,
+   "end": 14.49
   },
   {
    "chapter": "الأرقام",
@@ -210,48 +210,48 @@
     {
      "text": "والشركة",
      "hl": false,
-     "start": 14.9,
-     "end": 15.44
+     "start": 14.64,
+     "end": 15.68
     },
     {
      "text": "بتحكي",
      "hl": false,
-     "start": 15.48,
-     "end": 15.84
+     "start": 15.72,
+     "end": 16.16
     },
     {
      "text": "إنه",
      "hl": false,
-     "start": 15.92,
-     "end": 16.08
+     "start": 16.4,
+     "end": 16.8
     },
     {
      "text": "سبق",
      "hl": true,
-     "start": 16.16,
-     "end": 16.4
+     "start": 16.88,
+     "end": 17.2
     },
     {
      "text": "منافسيه",
      "hl": true,
-     "start": 16.48,
-     "end": 17.04
+     "start": 17.253,
+     "end": 17.84
     },
     {
      "text": "بأغلب",
      "hl": false,
-     "start": 17.147,
-     "end": 17.6
+     "start": 17.973,
+     "end": 18.48
     },
     {
      "text": "الاختبارات.",
      "hl": false,
-     "start": 17.648,
-     "end": 18.4
+     "start": 18.512,
+     "end": 19.24
     }
    ],
-   "start": 14.75,
-   "end": 18.463
+   "start": 14.49,
+   "end": 19.317
   },
   {
    "chapter": "للمبرمجين",
@@ -263,72 +263,72 @@
     {
      "text": "وللمبرمجين،",
      "hl": false,
-     "start": 18.613,
-     "end": 20.08
+     "start": 19.467,
+     "end": 20.64
     },
     {
      "text": "السعر",
      "hl": false,
-     "start": 20.14,
-     "end": 20.48
+     "start": 20.82,
+     "end": 21.52
     },
     {
      "text": "ضل",
      "hl": true,
-     "start": 20.56,
-     "end": 20.72
+     "start": 21.6,
+     "end": 21.84
     },
     {
      "text": "زي",
      "hl": true,
-     "start": 20.773,
-     "end": 20.88
+     "start": 21.92,
+     "end": 22.08
     },
     {
      "text": "ما",
      "hl": true,
-     "start": 20.933,
-     "end": 21.04
+     "start": 22.107,
+     "end": 22.16
     },
     {
      "text": "هو،",
      "hl": true,
-     "start": 21.12,
-     "end": 21.68
+     "start": 22.24,
+     "end": 22.88
     },
     {
      "text": "والسرعة",
      "hl": false,
-     "start": 21.72,
-     "end": 22.16
+     "start": 22.94,
+     "end": 23.44
     },
     {
      "text": "زادت",
      "hl": false,
-     "start": 22.2,
-     "end": 22.56
+     "start": 23.6,
+     "end": 24.08
     },
     {
      "text": "خمسة",
      "hl": true,
-     "start": 22.64,
-     "end": 22.88
+     "start": 24.16,
+     "end": 24.48
     },
     {
      "text": "وعشرين",
      "hl": true,
-     "start": 22.96,
-     "end": 23.28
+     "start": 24.533,
+     "end": 24.8
     },
     {
      "text": "بالمية.",
      "hl": true,
-     "start": 23.344,
-     "end": 23.84
+     "start": 24.864,
+     "end": 25.36
     }
    ],
-   "start": 18.463,
-   "end": 24.117
+   "start": 19.317,
+   "end": 25.743000000000002
   },
   {
    "chapter": "دورك",
@@ -336,107 +336,114 @@
    "accent": "واكتب Astra",
    "visual": "comment",
    "keyword": "Astra",
-   "say": "ابعته لصاحبك اللي بيستخدم شات جي بي تي كل يوم. واكتب *[Astra|أسترا]* بالتعليقات، وببعتلك رابط الإعلان.",
+   "say": "ابعته لصاحبك اللي بيستخدم شات جي بي تي كل يوم. واكتب *[Astra|أسترا]* بالتعليقات، وببعتلك الرابط تجرّبه بنفسك.",
+   "direct_link": "https://chatgpt.com",
    "words": [
     {
      "text": "ابعته",
      "hl": false,
-     "start": 24.267,
-     "end": 24.72
+     "start": 25.893,
+     "end": 26.32
     },
     {
      "text": "لصاحبك",
      "hl": false,
-     "start": 24.8,
-     "end": 25.28
+     "start": 26.4,
+     "end": 26.88
     },
     {
      "text": "اللي",
      "hl": false,
-     "start": 25.307,
-     "end": 25.44
+     "start": 26.907,
+     "end": 27.04
     },
     {
      "text": "بيستخدم",
      "hl": false,
-     "start": 25.467,
-     "end": 26.0
+     "start": 27.093,
+     "end": 27.6
     },
     {
      "text": "شات",
      "hl": false,
-     "start": 26.08,
-     "end": 26.24
+     "start": 27.68,
+     "end": 27.92
     },
     {
      "text": "جي",
      "hl": false,
-     "start": 26.293,
-     "end": 26.4
+     "start": 27.947,
+     "end": 28.0
     },
     {
      "text": "بي",
      "hl": false,
-     "start": 26.453,
-     "end": 26.56
+     "start": 28.053,
+     "end": 28.16
     },
     {
      "text": "تي",
      "hl": false,
-     "start": 26.6,
-     "end": 26.72
+     "start": 28.24,
+     "end": 28.52
     },
     {
      "text": "كل",
      "hl": false,
-     "start": 26.827,
-     "end": 27.04
+     "start": 28.587,
+     "end": 28.72
     },
     {
      "text": "يوم.",
      "hl": false,
-     "start": 27.1,
-     "end": 27.36
+     "start": 28.78,
+     "end": 29.52
     },
     {
      "text": "واكتب",
      "hl": false,
-     "start": 27.56,
-     "end": 28.08
+     "start": 29.56,
+     "end": 29.92
     },
     {
      "text": "Astra",
      "hl": true,
-     "start": 28.16,
-     "end": 28.48
+     "start": 30.04,
+     "end": 30.4
     },
     {
      "text": "بالتعليقات،",
      "hl": false,
-     "start": 28.52,
-     "end": 29.52
+     "start": 30.44,
+     "end": 31.6
     },
     {
      "text": "وببعتلك",
      "hl": false,
-     "start": 29.573,
-     "end": 30.16
+     "start": 31.653,
+     "end": 32.16
     },
     {
-     "text": "رابط",
+     "text": "الرابط",
      "hl": false,
-     "start": 30.224,
-     "end": 30.48
+     "start": 32.2,
+     "end": 32.64
     },
     {
-     "text": "الإعلان.",
+     "text": "تجرّبه",
      "hl": false,
-     "start": 30.52,
-     "end": 30.96
+     "start": 32.8,
+     "end": 33.36
+    },
+    {
+     "text": "بنفسك.",
+     "hl": false,
+     "start": 33.44,
+     "end": 34.08
     }
    ],
-   "start": 24.117,
-   "end": 31.76
+   "start": 25.743000000000002,
+   "end": 34.88
   }
  ]
 }
