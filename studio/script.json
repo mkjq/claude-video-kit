@@ -4,49 +4,78 @@
     "edge_voice": "ar-JO-TaimNeural",
     "elevenlabs_voice_id": "wxweiHvoC2r2jFM7mS8b",
     "elevenlabs_model": "eleven_v3",
-    "whole_script": true,
     "elevenlabs_settings": {
       "stability": 1.0,
       "similarity_boost": 0.85,
       "style": 0,
       "use_speaker_boost": true
-    }
+    },
+    "whole_script": true
+  },
+  "direct_link": "https://github.com/ProtonLumo/lumo-code",
+  "cta": "bio",
+  "link": {
+    "slug": "lumo",
+    "title": "Lumo Code",
+    "desc": "وكيل برمجة بالتيرمنال من Proton، بيخبّي بياناتك الحساسة قبل ما يطلع أي طلب، وبيشتغل كمان على نموذج على جهازك.",
+    "tags": [
+      "lumo",
+      "lumo code",
+      "لومو",
+      "proton",
+      "بروتون",
+      "وكيل برمجة",
+      "terminal",
+      "خصوصية",
+      "github",
+      "جيت هب"
+    ]
   },
   "segments": [
     {
-      "chapter": "الفكرة",
-      "title": "ليش تدفع؟",
-      "accent": "والبديل مجاني.",
-      "visual": "price",
-      "say": "كل شهر بتدفع *اشتراكات* على برامج… مع إنه إلها بدائل *مجانية* ومفتوحة المصدر، وبتعمل نفس الشغل. خليني أوريك ثلاثة."
+      "chapter": "LUMO CODE",
+      "title": "بروتون نزّلت وكيل برمجة",
+      "accent": "ومبني على الخصوصية",
+      "visual": "lumoHook",
+      "mode": "dark",
+      "say": "شركة *[Proton|بروتون]*، أصحاب الإيميل المشفّر، نزّلت وكيل برمجة اسمه *[Lumo Code|لومو كود]*."
     },
     {
-      "chapter": "مشغّل الفيديو",
-      "title": "VLC",
-      "accent": "بيشغّل أي إشي.",
-      "visual": "player",
-      "say": "أول وحدة: *[VLC|في إل سي]*. أغلب صيغ الفيديو والصوت بيفتحها مباشرة، بدون ما تنزّل ولا *إضافة*."
+      "chapter": "TERMINAL",
+      "title": "بالتيرمنال",
+      "accent": "وبيستأذنك قبل الخطر",
+      "visual": "lumoTerm",
+      "say": "بيشتغل بالتيرمنال، *بيقرأ كودك* وبيعدّل، وقبل أي خطوة خطيرة *بيستأذنك*."
     },
     {
-      "chapter": "المتصفح",
-      "title": "Firefox",
-      "accent": "خصوصيتك إلك.",
-      "visual": "browser",
-      "say": "الثانية: *[Firefox|فايرفوكس]*. متصفح من موزيلا، مفتوح المصدر، وفيه *حماية من التتبع* شغّالة من أول ما تنزّله."
+      "chapter": "PRIVACY MODE",
+      "title": "بيخبّي أسرارك",
+      "accent": "قبل ما تطلع من جهازك",
+      "visual": "lumoMask",
+      "say": "والأحلى: *وضع الخصوصية*، بيخبّي إيميلاتك وأرقامك ومفاتيحك قبل ما تطلع من جهازك."
     },
     {
-      "chapter": "تعديل الصور",
-      "title": "GIMP",
-      "accent": "محرر صور ببلاش.",
-      "visual": "layers",
-      "say": "والثالثة: *[GIMP|جيمب]*. محرر صور فيه *طبقات*، وفلاتر، وتعديل ألوان… يعني أغلب اللي بتحتاجه للتصميم، *ببلاش*."
+      "chapter": "VERIFY",
+      "title": "كل جلسة موقّعة",
+      "accent": "وبتثبت شو صار",
+      "visual": "lumoVerify",
+      "say": "وكل جلسة *موقّعة ومختومة*، فبتقدر تثبت شو عمل بالزبط."
     },
     {
-      "chapter": "دورك",
-      "title": "إنت شو بتستخدم؟",
-      "accent": "اكتبها تحت.",
-      "visual": "comment",
-      "say": "جرّبهم… وإذا عندك أداة مجانية ما بتستغني عنها، *اكتبها بالتعليقات*."
+      "chapter": "LOCAL",
+      "title": "على جهازك ببلاش",
+      "accent": "بدون حساب ولا مفتاح",
+      "visual": "lumoLocal",
+      "say": "وببلاش؟ شغّله على *نموذج على جهازك*، بدون حساب ولا مفتاح."
+    },
+    {
+      "chapter": "SHARE",
+      "title": "ابعته لصاحبك",
+      "accent": "والرابط بالبايو",
+      "visual": "bio",
+      "direct_link": "https://github.com/ProtonLumo/lumo-code",
+      "say": "ابعته لصاحبك المبرمج. والرابط *بالبايو*."
     }
-  ]
+  ],
+  "accent_color": "#7B5CFF"
 }
