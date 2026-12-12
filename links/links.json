@@ -1,3 +1,4 @@
 [
-{"slug": "chatgpt-astra", "title": "GPT-6.3 Astra", "desc": "نموذج OpenAI الجديد بيسمع الصوت ويشوف الفيديو مباشرة، وبتجربه من ChatGPT.", "url": "https://chatgpt.com", "date": "2026-12-12", "tags": ["astra", "استرا", "أسترا", "chatgpt", "شات جي بي تي", "openai", "gpt"]}
+{"slug": "chatgpt-astra", "title": "GPT-6.3 Astra", "desc": "نموذج OpenAI الجديد بيسمع الصوت ويشوف الفيديو مباشرة، وبتجربه من ChatGPT.", "url": "https://chatgpt.com", "date": "2026-12-12", "tags": ["astra", "استرا", "أسترا", "chatgpt", "شات جي بي تي", "openai", "gpt"]},
+{"slug": "rea", "title": "REA", "desc": "أداة مفتوحة المصدر بتخلي وكيل البرمجة يفتح أي برنامج ويشرحلك شو جواه، وبالدليل.", "url": "https://github.com/morluto/rea", "date": "2026-12-12", "tags": ["rea", "ريا", "reverse engineering", "هندسة عكسية", "mcp", "github", "جيت هب", "أمن"]}
 ]
