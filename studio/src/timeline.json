@@ -1,506 +1,639 @@
 {
  "channel": "تقنية بالعربي",
- "provider": "edge",
- "duration": 53.78,
+ "provider": "elevenlabs",
+ "model": "eleven_multilingual_v2",
+ "settings": {
+  "stability": 0.7,
+  "similarity_boost": 0.85,
+  "style": 0,
+  "use_speaker_boost": true,
+  "speed": 1.0
+ },
+ "duration": 48.29,
  "segments": [
   {
-   "chapter": "الفكرة",
-   "title": "ليش تدفع؟",
-   "accent": "والبديل مجاني.",
-   "visual": "price",
-   "say": "كل شهر بتدفع *اشتراكات* على برامج… مع إنه إلها بدائل *مجانية* ومفتوحة المصدر، وبتعمل نفس الشغل. خليني أوريك ثلاثة.",
+   "chapter": "الخبر",
+   "title": "نموذج جديد",
+   "accent": "من OpenAI",
+   "visual": "headline",
+   "say": "أوبن إيه آي نزّلت امبارح نموذج جديد اسمه *[GPT-6.3 Astra|جي بي تي سِكس بوينت ثري أسترا]*. وهاد إجا بعد أقل من *شهر* من النسخة اللي قبله.",
    "words": [
     {
-     "text": "كل",
+     "text": "أوبن",
      "hl": false,
-     "start": 0.5,
-     "end": 0.7
+     "start": 0.4,
+     "end": 0.737
+    },
+    {
+     "text": "إيه",
+     "hl": false,
+     "start": 0.806,
+     "end": 0.957
+    },
+    {
+     "text": "آي",
+     "hl": false,
+     "start": 1.05,
+     "end": 1.282
+    },
+    {
+     "text": "نزّلت",
+     "hl": false,
+     "start": 1.352,
+     "end": 1.828
+    },
+    {
+     "text": "امبارح",
+     "hl": false,
+     "start": 1.863,
+     "end": 2.258
+    },
+    {
+     "text": "نموذج",
+     "hl": false,
+     "start": 2.327,
+     "end": 2.745
+    },
+    {
+     "text": "جديد",
+     "hl": false,
+     "start": 2.768,
+     "end": 3.198
+    },
+    {
+     "text": "اسمه",
+     "hl": false,
+     "start": 3.442,
+     "end": 3.779
+    },
+    {
+     "text": "GPT-6.3 Astra.",
+     "hl": true,
+     "start": 3.848,
+     "end": 5.717
+    },
+    {
+     "text": "وهاد",
+     "hl": false,
+     "start": 6.042,
+     "end": 6.449
+    },
+    {
+     "text": "إجا",
+     "hl": false,
+     "start": 6.495,
+     "end": 6.681
+    },
+    {
+     "text": "بعد",
+     "hl": false,
+     "start": 6.716,
+     "end": 6.913
+    },
+    {
+     "text": "أقل",
+     "hl": false,
+     "start": 6.983,
+     "end": 7.157
+    },
+    {
+     "text": "من",
+     "hl": false,
+     "start": 7.238,
+     "end": 7.331
     },
     {
      "text": "شهر",
-     "hl": false,
-     "start": 0.725,
-     "end": 1.075
-    },
-    {
-     "text": "بتدفع",
-     "hl": false,
-     "start": 1.087,
-     "end": 1.638
-    },
-    {
-     "text": "اشتراكات",
      "hl": true,
-     "start": 1.638,
-     "end": 2.325
-    },
-    {
-     "text": "على",
-     "hl": false,
-     "start": 2.325,
-     "end": 2.538
-    },
-    {
-     "text": "برامج…",
-     "hl": false,
-     "start": 2.538,
-     "end": 3.062
-    },
-    {
-     "text": "مع",
-     "hl": false,
-     "start": 4.013,
-     "end": 4.225
-    },
-    {
-     "text": "إنه",
-     "hl": false,
-     "start": 4.225,
-     "end": 4.538
-    },
-    {
-     "text": "إلها",
-     "hl": false,
-     "start": 4.538,
-     "end": 4.913
-    },
-    {
-     "text": "بدائل",
-     "hl": false,
-     "start": 4.925,
-     "end": 5.375
-    },
-    {
-     "text": "مجانية",
-     "hl": true,
-     "start": 5.375,
-     "end": 6.075
-    },
-    {
-     "text": "ومفتوحة",
-     "hl": false,
-     "start": 6.075,
-     "end": 6.788
-    },
-    {
-     "text": "المصدر،",
-     "hl": false,
-     "start": 6.8,
-     "end": 7.25
-    },
-    {
-     "text": "وبتعمل",
-     "hl": false,
-     "start": 7.538,
-     "end": 8.162
-    },
-    {
-     "text": "نفس",
-     "hl": false,
-     "start": 8.162,
-     "end": 8.513
-    },
-    {
-     "text": "الشغل.",
-     "hl": false,
-     "start": 8.513,
-     "end": 8.938
-    },
-    {
-     "text": "خليني",
-     "hl": false,
-     "start": 9.875,
-     "end": 10.325
-    },
-    {
-     "text": "أوريك",
-     "hl": false,
-     "start": 10.338,
-     "end": 10.675
-    },
-    {
-     "text": "ثلاثة.",
-     "hl": false,
-     "start": 10.688,
-     "end": 11.3
-    }
-   ],
-   "start": 0.0,
-   "end": 12.56
-  },
-  {
-   "chapter": "مشغّل الفيديو",
-   "title": "VLC",
-   "accent": "بيشغّل أي إشي.",
-   "visual": "player",
-   "say": "أول وحدة: *[VLC|في إل سي]*. أغلب صيغ الفيديو والصوت بيفتحها مباشرة، بدون ما تنزّل ولا *إضافة*.",
-   "words": [
-    {
-     "text": "أول",
-     "hl": false,
-     "start": 12.66,
-     "end": 13.035
-    },
-    {
-     "text": "وحدة:",
-     "hl": false,
-     "start": 13.035,
-     "end": 13.535
-    },
-    {
-     "text": "VLC.",
-     "hl": true,
-     "start": 13.785,
-     "end": 14.498
-    },
-    {
-     "text": "أغلب",
-     "hl": false,
-     "start": 15.41,
-     "end": 15.823
-    },
-    {
-     "text": "صيغ",
-     "hl": false,
-     "start": 15.823,
-     "end": 16.198
-    },
-    {
-     "text": "الفيديو",
-     "hl": false,
-     "start": 16.223,
-     "end": 16.635
-    },
-    {
-     "text": "والصوت",
-     "hl": false,
-     "start": 16.635,
-     "end": 17.098
-    },
-    {
-     "text": "بيفتحها",
-     "hl": false,
-     "start": 17.123,
-     "end": 17.823
-    },
-    {
-     "text": "مباشرة،",
-     "hl": false,
-     "start": 17.823,
-     "end": 18.547
-    },
-    {
-     "text": "بدون",
-     "hl": false,
-     "start": 18.823,
-     "end": 19.21
-    },
-    {
-     "text": "ما",
-     "hl": false,
-     "start": 19.223,
-     "end": 19.36
-    },
-    {
-     "text": "تنزّل",
-     "hl": false,
-     "start": 19.36,
-     "end": 19.86
-    },
-    {
-     "text": "ولا",
-     "hl": false,
-     "start": 19.86,
-     "end": 20.098
-    },
-    {
-     "text": "إضافة.",
-     "hl": true,
-     "start": 20.098,
-     "end": 20.697
-    }
-   ],
-   "start": 12.56,
-   "end": 21.91
-  },
-  {
-   "chapter": "المتصفح",
-   "title": "Firefox",
-   "accent": "خصوصيتك إلك.",
-   "visual": "browser",
-   "say": "الثانية: *[Firefox|فايرفوكس]*. متصفح من موزيلا، مفتوح المصدر، وفيه *حماية من التتبع* شغّالة من أول ما تنزّله.",
-   "words": [
-    {
-     "text": "الثانية:",
-     "hl": false,
-     "start": 22.01,
-     "end": 22.773
-    },
-    {
-     "text": "Firefox.",
-     "hl": true,
-     "start": 23.06,
-     "end": 23.885
-    },
-    {
-     "text": "متصفح",
-     "hl": false,
-     "start": 24.76,
-     "end": 25.523
+     "start": 7.389,
+     "end": 7.587
     },
     {
      "text": "من",
      "hl": false,
-     "start": 25.523,
-     "end": 25.66
+     "start": 7.645,
+     "end": 7.761
     },
     {
-     "text": "موزيلا،",
+     "text": "النسخة",
      "hl": false,
-     "start": 25.66,
-     "end": 26.235
-    },
-    {
-     "text": "مفتوح",
-     "hl": false,
-     "start": 26.61,
-     "end": 27.11
-    },
-    {
-     "text": "المصدر،",
-     "hl": false,
-     "start": 27.123,
-     "end": 27.585
-    },
-    {
-     "text": "وفيه",
-     "hl": false,
-     "start": 27.898,
-     "end": 28.31
-    },
-    {
-     "text": "حماية",
-     "hl": true,
-     "start": 28.348,
-     "end": 28.91
-    },
-    {
-     "text": "من",
-     "hl": true,
-     "start": 28.947,
-     "end": 29.148
-    },
-    {
-     "text": "التتبع",
-     "hl": true,
-     "start": 29.148,
-     "end": 29.71
-    },
-    {
-     "text": "شغّالة",
-     "hl": false,
-     "start": 29.71,
-     "end": 30.335
-    },
-    {
-     "text": "من",
-     "hl": false,
-     "start": 30.335,
-     "end": 30.485
-    },
-    {
-     "text": "أول",
-     "hl": false,
-     "start": 30.485,
-     "end": 30.822
-    },
-    {
-     "text": "ما",
-     "hl": false,
-     "start": 30.835,
-     "end": 30.973
-    },
-    {
-     "text": "تنزّله.",
-     "hl": false,
-     "start": 30.973,
-     "end": 31.547
-    }
-   ],
-   "start": 21.91,
-   "end": 32.77
-  },
-  {
-   "chapter": "تعديل الصور",
-   "title": "GIMP",
-   "accent": "محرر صور ببلاش.",
-   "visual": "layers",
-   "say": "والثالثة: *[GIMP|جيمب]*. محرر صور فيه *طبقات*، وفلاتر، وتعديل ألوان… يعني أغلب اللي بتحتاجه للتصميم، *ببلاش*.",
-   "words": [
-    {
-     "text": "والثالثة:",
-     "hl": false,
-     "start": 32.87,
-     "end": 33.732
-    },
-    {
-     "text": "GIMP.",
-     "hl": true,
-     "start": 33.932,
-     "end": 34.357
-    },
-    {
-     "text": "محرر",
-     "hl": false,
-     "start": 35.245,
-     "end": 35.795
-    },
-    {
-     "text": "صور",
-     "hl": false,
-     "start": 35.795,
-     "end": 36.207
-    },
-    {
-     "text": "فيه",
-     "hl": false,
-     "start": 36.207,
-     "end": 36.482
-    },
-    {
-     "text": "طبقات،",
-     "hl": true,
-     "start": 36.52,
-     "end": 37.082
-    },
-    {
-     "text": "وفلاتر،",
-     "hl": false,
-     "start": 37.495,
-     "end": 38.12
-    },
-    {
-     "text": "وتعديل",
-     "hl": false,
-     "start": 38.42,
-     "end": 39.032
-    },
-    {
-     "text": "ألوان…",
-     "hl": false,
-     "start": 39.057,
-     "end": 39.507
-    },
-    {
-     "text": "يعني",
-     "hl": false,
-     "start": 40.495,
-     "end": 40.882
-    },
-    {
-     "text": "أغلب",
-     "hl": false,
-     "start": 40.895,
-     "end": 41.332
+     "start": 7.807,
+     "end": 8.167
     },
     {
      "text": "اللي",
      "hl": false,
-     "start": 41.332,
-     "end": 41.532
+     "start": 8.19,
+     "end": 8.341
     },
     {
-     "text": "بتحتاجه",
+     "text": "قبله.",
      "hl": false,
-     "start": 41.557,
-     "end": 42.282
-    },
-    {
-     "text": "للتصميم،",
-     "hl": false,
-     "start": 42.295,
-     "end": 42.982
-    },
-    {
-     "text": "ببلاش.",
-     "hl": true,
-     "start": 43.282,
-     "end": 43.92
+     "start": 8.364,
+     "end": 8.84
     }
    ],
-   "start": 32.77,
-   "end": 45.17
+   "start": 0.0,
+   "end": 9.294
   },
   {
-   "chapter": "دورك",
-   "title": "إنت شو بتستخدم؟",
-   "accent": "اكتبها تحت.",
-   "visual": "comment",
-   "say": "جرّبهم… وإذا عندك أداة مجانية ما بتستغني عنها، *اكتبها بالتعليقات*.",
+   "chapter": "بيسمع وبيشوف",
+   "title": "صوت وفيديو",
+   "accent": "مباشرة.",
+   "visual": "senses",
+   "say": "أول إشي، صار *يسمع الصوت ويشوف الفيديو* بشكل مباشر. يعني ما بيعتمد بس على نص مكتوب، أو صور ثابتة.",
    "words": [
     {
-     "text": "جرّبهم…",
+     "text": "أول",
      "hl": false,
-     "start": 45.27,
-     "end": 45.982
+     "start": 9.444,
+     "end": 9.792
     },
     {
-     "text": "وإذا",
+     "text": "إشي،",
      "hl": false,
-     "start": 46.907,
-     "end": 47.32
+     "start": 9.839,
+     "end": 10.292
     },
     {
-     "text": "عندك",
+     "text": "صار",
      "hl": false,
-     "start": 47.32,
-     "end": 47.682
+     "start": 10.617,
+     "end": 10.837
     },
     {
-     "text": "أداة",
-     "hl": false,
-     "start": 47.682,
-     "end": 48.095
+     "text": "يسمع",
+     "hl": true,
+     "start": 10.884,
+     "end": 11.151
     },
     {
-     "text": "مجانية",
+     "text": "الصوت",
+     "hl": true,
+     "start": 11.197,
+     "end": 11.65
+    },
+    {
+     "text": "ويشوف",
+     "hl": true,
+     "start": 11.859,
+     "end": 12.323
+    },
+    {
+     "text": "الفيديو",
+     "hl": true,
+     "start": 12.381,
+     "end": 12.695
+    },
+    {
+     "text": "بشكل",
      "hl": false,
-     "start": 48.095,
-     "end": 48.82
+     "start": 12.718,
+     "end": 13.032
+    },
+    {
+     "text": "مباشر.",
+     "hl": false,
+     "start": 13.078,
+     "end": 13.74
+    },
+    {
+     "text": "يعني",
+     "hl": false,
+     "start": 14.123,
+     "end": 14.436
     },
     {
      "text": "ما",
      "hl": false,
-     "start": 48.832,
-     "end": 48.982
+     "start": 14.483,
+     "end": 14.553
     },
     {
-     "text": "بتستغني",
+     "text": "بيعتمد",
      "hl": false,
-     "start": 48.982,
-     "end": 49.607
+     "start": 14.611,
+     "end": 15.075
     },
     {
-     "text": "عنها،",
+     "text": "بس",
      "hl": false,
-     "start": 49.607,
-     "end": 50.007
+     "start": 15.121,
+     "end": 15.319
     },
     {
-     "text": "اكتبها",
+     "text": "على",
+     "hl": false,
+     "start": 15.435,
+     "end": 15.539
+    },
+    {
+     "text": "نص",
+     "hl": false,
+     "start": 15.597,
+     "end": 15.806
+    },
+    {
+     "text": "مكتوب،",
+     "hl": false,
+     "start": 15.887,
+     "end": 16.549
+    },
+    {
+     "text": "أو",
+     "hl": false,
+     "start": 16.793,
+     "end": 16.967
+    },
+    {
+     "text": "صور",
+     "hl": false,
+     "start": 17.048,
+     "end": 17.246
+    },
+    {
+     "text": "ثابتة.",
+     "hl": false,
+     "start": 17.327,
+     "end": 17.942
+    }
+   ],
+   "start": 9.294,
+   "end": 18.396
+  },
+  {
+   "chapter": "شغل لساعات",
+   "title": "الوضع المستمر",
+   "accent": "Persistent mode",
+   "visual": "timer",
+   "say": "ثاني إشي، فيه وضع جديد بتعطيه فيه طلب واحد. وهو بضل يشتغل عليه *ساعات*، وأحيانًا أكثر من *يوم كامل*.",
+   "words": [
+    {
+     "text": "ثاني",
+     "hl": false,
+     "start": 18.546,
+     "end": 18.848
+    },
+    {
+     "text": "إشي،",
+     "hl": false,
+     "start": 18.883,
+     "end": 19.428
+    },
+    {
+     "text": "فيه",
+     "hl": false,
+     "start": 19.753,
+     "end": 19.951
+    },
+    {
+     "text": "وضع",
+     "hl": false,
+     "start": 19.986,
+     "end": 20.241
+    },
+    {
+     "text": "جديد",
+     "hl": false,
+     "start": 20.299,
+     "end": 20.555
+    },
+    {
+     "text": "بتعطيه",
+     "hl": false,
+     "start": 20.613,
+     "end": 20.973
+    },
+    {
+     "text": "فيه",
+     "hl": false,
+     "start": 21.007,
+     "end": 21.112
+    },
+    {
+     "text": "طلب",
+     "hl": false,
+     "start": 21.17,
+     "end": 21.437
+    },
+    {
+     "text": "واحد.",
+     "hl": false,
+     "start": 21.518,
+     "end": 22.017
+    },
+    {
+     "text": "وهو",
+     "hl": false,
+     "start": 22.401,
+     "end": 22.563
+    },
+    {
+     "text": "بضل",
+     "hl": false,
+     "start": 22.656,
+     "end": 22.911
+    },
+    {
+     "text": "يشتغل",
+     "hl": false,
+     "start": 22.946,
+     "end": 23.283
+    },
+    {
+     "text": "عليه",
+     "hl": false,
+     "start": 23.353,
+     "end": 23.504
+    },
+    {
+     "text": "ساعات،",
      "hl": true,
-     "start": 50.357,
-     "end": 50.87
+     "start": 23.55,
+     "end": 24.223
+    },
+    {
+     "text": "وأحيانًا",
+     "hl": false,
+     "start": 24.606,
+     "end": 25.489
+    },
+    {
+     "text": "أكثر",
+     "hl": false,
+     "start": 25.814,
+     "end": 26.185
+    },
+    {
+     "text": "من",
+     "hl": false,
+     "start": 26.243,
+     "end": 26.348
+    },
+    {
+     "text": "يوم",
+     "hl": true,
+     "start": 26.394,
+     "end": 26.545
+    },
+    {
+     "text": "كامل.",
+     "hl": true,
+     "start": 26.627,
+     "end": 27.161
+    }
+   ],
+   "start": 18.396,
+   "end": 27.452
+  },
+  {
+   "chapter": "الأرقام",
+   "title": "حسب الشركة",
+   "accent": "الأول بأغلب الاختبارات.",
+   "visual": "bench",
+   "say": "والشركة بتحكي إنه *سبق منافسيه* بأغلب الاختبارات. ومشتركين بلس وبرو صار إلهم *ثلاث أضعاف* الاستخدام.",
+   "words": [
+    {
+     "text": "والشركة",
+     "hl": false,
+     "start": 27.602,
+     "end": 28.113
+    },
+    {
+     "text": "بتحكي",
+     "hl": false,
+     "start": 28.136,
+     "end": 28.449
+    },
+    {
+     "text": "إنه",
+     "hl": false,
+     "start": 28.473,
+     "end": 28.612
+    },
+    {
+     "text": "سبق",
+     "hl": true,
+     "start": 28.658,
+     "end": 28.891
+    },
+    {
+     "text": "منافسيه",
+     "hl": true,
+     "start": 28.925,
+     "end": 29.401
+    },
+    {
+     "text": "بأغلب",
+     "hl": false,
+     "start": 29.436,
+     "end": 29.796
+    },
+    {
+     "text": "الاختبارات.",
+     "hl": false,
+     "start": 29.843,
+     "end": 30.737
+    },
+    {
+     "text": "ومشتركين",
+     "hl": false,
+     "start": 31.178,
+     "end": 31.828
+    },
+    {
+     "text": "بلس",
+     "hl": false,
+     "start": 31.886,
+     "end": 32.176
+    },
+    {
+     "text": "وبرو",
+     "hl": false,
+     "start": 32.246,
+     "end": 32.606
+    },
+    {
+     "text": "صار",
+     "hl": false,
+     "start": 32.989,
+     "end": 33.244
+    },
+    {
+     "text": "إلهم",
+     "hl": false,
+     "start": 33.302,
+     "end": 33.546
+    },
+    {
+     "text": "ثلاث",
+     "hl": true,
+     "start": 33.639,
+     "end": 33.895
+    },
+    {
+     "text": "أضعاف",
+     "hl": true,
+     "start": 33.941,
+     "end": 34.266
+    },
+    {
+     "text": "الاستخدام.",
+     "hl": false,
+     "start": 34.313,
+     "end": 35.218
+    }
+   ],
+   "start": 27.452,
+   "end": 35.509
+  },
+  {
+   "chapter": "للمبرمجين",
+   "title": "نفس السعر",
+   "accent": "وأسرع ٢٥٪",
+   "visual": "speed",
+   "say": "وللمبرمجين، السعر *ضل زي ما هو*، والسرعة زادت *خمسة وعشرين بالمية*.",
+   "words": [
+    {
+     "text": "وللمبرمجين،",
+     "hl": false,
+     "start": 35.659,
+     "end": 36.925
+    },
+    {
+     "text": "السعر",
+     "hl": false,
+     "start": 37.308,
+     "end": 37.772
+    },
+    {
+     "text": "ضل",
+     "hl": true,
+     "start": 37.842,
+     "end": 38.04
+    },
+    {
+     "text": "زي",
+     "hl": true,
+     "start": 38.156,
+     "end": 38.295
+    },
+    {
+     "text": "ما",
+     "hl": true,
+     "start": 38.353,
+     "end": 38.423
+    },
+    {
+     "text": "هو،",
+     "hl": true,
+     "start": 38.469,
+     "end": 38.852
+    },
+    {
+     "text": "والسرعة",
+     "hl": false,
+     "start": 39.235,
+     "end": 39.723
+    },
+    {
+     "text": "زادت",
+     "hl": false,
+     "start": 39.769,
+     "end": 40.002
+    },
+    {
+     "text": "خمسة",
+     "hl": true,
+     "start": 40.071,
+     "end": 40.361
+    },
+    {
+     "text": "وعشرين",
+     "hl": true,
+     "start": 40.396,
+     "end": 40.756
+    },
+    {
+     "text": "بالمية.",
+     "hl": true,
+     "start": 40.814,
+     "end": 41.43
+    }
+   ],
+   "start": 35.509,
+   "end": 41.883
+  },
+  {
+   "chapter": "دورك",
+   "title": "إنت جرّبته؟",
+   "accent": "اكتبلي تحت.",
+   "visual": "comment",
+   "say": "إنت جرّبته؟ وشو أول إشي بدك تجرّبه فيه؟ *اكتبلي بالتعليقات*.",
+   "words": [
+    {
+     "text": "إنت",
+     "hl": false,
+     "start": 42.033,
+     "end": 42.277
+    },
+    {
+     "text": "جرّبته؟",
+     "hl": false,
+     "start": 42.358,
+     "end": 43.078
+    },
+    {
+     "text": "وشو",
+     "hl": false,
+     "start": 43.519,
+     "end": 43.856
+    },
+    {
+     "text": "أول",
+     "hl": false,
+     "start": 43.903,
+     "end": 44.146
+    },
+    {
+     "text": "إشي",
+     "hl": false,
+     "start": 44.193,
+     "end": 44.32
+    },
+    {
+     "text": "بدك",
+     "hl": false,
+     "start": 44.355,
+     "end": 44.611
+    },
+    {
+     "text": "تجرّبه",
+     "hl": false,
+     "start": 44.657,
+     "end": 45.04
+    },
+    {
+     "text": "فيه؟",
+     "hl": false,
+     "start": 45.087,
+     "end": 45.493
+    },
+    {
+     "text": "اكتبلي",
+     "hl": true,
+     "start": 45.818,
+     "end": 46.259
     },
     {
      "text": "بالتعليقات.",
      "hl": true,
-     "start": 50.87,
-     "end": 51.695
+     "start": 46.294,
+     "end": 47.49
     }
    ],
-   "start": 45.17,
-   "end": 53.78
+   "start": 41.883,
+   "end": 48.29
   }
  ]
 }
