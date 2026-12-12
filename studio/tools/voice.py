@@ -125,7 +125,7 @@ async def edge_segment(text, voice, mp3):
     return marks
 
 
-DEFAULT_SETTINGS = {"stability": 0.7, "similarity_boost": 0.85, "style": 0.0, "use_speaker_boost": True, "speed": 1.0}
+DEFAULT_SETTINGS = {"stability": 1.0, "similarity_boost": 0.85, "style": 0.0, "use_speaker_boost": True, "speed": 1.0}
 
 
 def eleven_segment(text, voice_id, model, mp3, prev_text, next_text, settings=None):

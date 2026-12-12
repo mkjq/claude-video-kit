@@ -2,8 +2,15 @@
   "channel": "تقنية بالعربي",
   "voice": {
     "edge_voice": "ar-JO-TaimNeural",
-    "elevenlabs_voice_id": "",
-    "elevenlabs_model": "eleven_multilingual_v2"
+    "elevenlabs_voice_id": "wxweiHvoC2r2jFM7mS8b",
+    "elevenlabs_model": "eleven_v3",
+    "whole_script": true,
+    "elevenlabs_settings": {
+      "stability": 1.0,
+      "similarity_boost": 0.85,
+      "style": 0,
+      "use_speaker_boost": true
+    }
   },
   "segments": [
     {
