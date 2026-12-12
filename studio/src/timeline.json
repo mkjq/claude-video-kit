@@ -1,506 +1,394 @@
 {
  "channel": "تقنية بالعربي",
- "provider": "edge",
- "duration": 53.78,
+ "provider": "elevenlabs",
+ "model": "eleven_v3",
+ "settings": {
+  "stability": 1.0,
+  "similarity_boost": 0.85,
+  "style": 0,
+  "use_speaker_boost": true
+ },
+ "duration": 36.4,
  "segments": [
   {
-   "chapter": "الفكرة",
-   "title": "ليش تدفع؟",
-   "accent": "والبديل مجاني.",
-   "visual": "price",
-   "say": "كل شهر بتدفع *اشتراكات* على برامج… مع إنه إلها بدائل *مجانية* ومفتوحة المصدر، وبتعمل نفس الشغل. خليني أوريك ثلاثة.",
+   "chapter": "ARTCRAFT",
+   "title": "43 ألف نجمة",
+   "accent": "لبرنامج رسم مجاني",
+   "visual": "acHook",
+   "mode": "dark",
+   "say": "*[43 ألف|ثلاث وأربعين ألف]* نجمة على [GitHub|جيت هب]، لبرنامج مجاني اسمه *[ArtCraft|آرت كرافت]*.",
    "words": [
     {
-     "text": "كل",
-     "hl": false,
-     "start": 0.5,
-     "end": 0.7
-    },
-    {
-     "text": "شهر",
-     "hl": false,
-     "start": 0.725,
-     "end": 1.075
-    },
-    {
-     "text": "بتدفع",
-     "hl": false,
-     "start": 1.087,
-     "end": 1.638
-    },
-    {
-     "text": "اشتراكات",
+     "text": "43 ألف",
      "hl": true,
-     "start": 1.638,
-     "end": 2.325
+     "start": 0.4,
+     "end": 2.0
+    },
+    {
+     "text": "نجمة",
+     "hl": false,
+     "start": 2.12,
+     "end": 2.56
     },
     {
      "text": "على",
      "hl": false,
-     "start": 2.325,
-     "end": 2.538
+     "start": 2.7,
+     "end": 3.12
     },
     {
-     "text": "برامج…",
+     "text": "GitHub،",
      "hl": false,
-     "start": 2.538,
-     "end": 3.062
+     "start": 3.16,
+     "end": 3.68
     },
     {
-     "text": "مع",
+     "text": "لبرنامج",
      "hl": false,
-     "start": 4.013,
-     "end": 4.225
+     "start": 4.0,
+     "end": 4.8
     },
     {
-     "text": "إنه",
+     "text": "مجاني",
      "hl": false,
-     "start": 4.225,
-     "end": 4.538
+     "start": 4.88,
+     "end": 5.36
     },
     {
-     "text": "إلها",
+     "text": "اسمه",
      "hl": false,
-     "start": 4.538,
-     "end": 4.913
+     "start": 5.493,
+     "end": 5.92
     },
     {
-     "text": "بدائل",
-     "hl": false,
-     "start": 4.925,
-     "end": 5.375
-    },
-    {
-     "text": "مجانية",
+     "text": "ArtCraft.",
      "hl": true,
-     "start": 5.375,
-     "end": 6.075
-    },
-    {
-     "text": "ومفتوحة",
-     "hl": false,
-     "start": 6.075,
-     "end": 6.788
-    },
-    {
-     "text": "المصدر،",
-     "hl": false,
-     "start": 6.8,
-     "end": 7.25
-    },
-    {
-     "text": "وبتعمل",
-     "hl": false,
-     "start": 7.538,
-     "end": 8.162
-    },
-    {
-     "text": "نفس",
-     "hl": false,
-     "start": 8.162,
-     "end": 8.513
-    },
-    {
-     "text": "الشغل.",
-     "hl": false,
-     "start": 8.513,
-     "end": 8.938
-    },
-    {
-     "text": "خليني",
-     "hl": false,
-     "start": 9.875,
-     "end": 10.325
-    },
-    {
-     "text": "أوريك",
-     "hl": false,
-     "start": 10.338,
-     "end": 10.675
-    },
-    {
-     "text": "ثلاثة.",
-     "hl": false,
-     "start": 10.688,
-     "end": 11.3
+     "start": 6.0,
+     "end": 6.76
     }
    ],
    "start": 0.0,
-   "end": 12.56
+   "end": 7.023
   },
   {
-   "chapter": "مشغّل الفيديو",
-   "title": "VLC",
-   "accent": "بيشغّل أي إشي.",
-   "visual": "player",
-   "say": "أول وحدة: *[VLC|في إل سي]*. أغلب صيغ الفيديو والصوت بيفتحها مباشرة، بدون ما تنزّل ولا *إضافة*.",
+   "chapter": "الفكرة",
+   "title": "إنت المخرج",
+   "accent": "مش البرومبت",
+   "visual": "acPose",
+   "say": "بدل ما تكتب وصف وتستنّى الحظ، *بتوقّف الشخصية بإيدك*، وبتحط الكاميرا وين بدك.",
    "words": [
     {
-     "text": "أول",
+     "text": "بدل",
      "hl": false,
-     "start": 12.66,
-     "end": 13.035
-    },
-    {
-     "text": "وحدة:",
-     "hl": false,
-     "start": 13.035,
-     "end": 13.535
-    },
-    {
-     "text": "VLC.",
-     "hl": true,
-     "start": 13.785,
-     "end": 14.498
-    },
-    {
-     "text": "أغلب",
-     "hl": false,
-     "start": 15.41,
-     "end": 15.823
-    },
-    {
-     "text": "صيغ",
-     "hl": false,
-     "start": 15.823,
-     "end": 16.198
-    },
-    {
-     "text": "الفيديو",
-     "hl": false,
-     "start": 16.223,
-     "end": 16.635
-    },
-    {
-     "text": "والصوت",
-     "hl": false,
-     "start": 16.635,
-     "end": 17.098
-    },
-    {
-     "text": "بيفتحها",
-     "hl": false,
-     "start": 17.123,
-     "end": 17.823
-    },
-    {
-     "text": "مباشرة،",
-     "hl": false,
-     "start": 17.823,
-     "end": 18.547
-    },
-    {
-     "text": "بدون",
-     "hl": false,
-     "start": 18.823,
-     "end": 19.21
+     "start": 7.173,
+     "end": 8.0
     },
     {
      "text": "ما",
      "hl": false,
-     "start": 19.223,
-     "end": 19.36
+     "start": 8.027,
+     "end": 8.08
     },
     {
-     "text": "تنزّل",
+     "text": "تكتب",
      "hl": false,
-     "start": 19.36,
-     "end": 19.86
+     "start": 8.16,
+     "end": 8.48
     },
     {
-     "text": "ولا",
+     "text": "وصف",
      "hl": false,
-     "start": 19.86,
-     "end": 20.098
+     "start": 8.52,
+     "end": 8.8
     },
     {
-     "text": "إضافة.",
+     "text": "وتستنّى",
+     "hl": false,
+     "start": 8.907,
+     "end": 9.44
+    },
+    {
+     "text": "الحظ،",
+     "hl": false,
+     "start": 9.48,
+     "end": 10.4
+    },
+    {
+     "text": "بتوقّف",
      "hl": true,
-     "start": 20.098,
-     "end": 20.697
+     "start": 10.453,
+     "end": 10.88
+    },
+    {
+     "text": "الشخصية",
+     "hl": true,
+     "start": 10.933,
+     "end": 11.36
+    },
+    {
+     "text": "بإيدك،",
+     "hl": true,
+     "start": 11.44,
+     "end": 12.08
+    },
+    {
+     "text": "وبتحط",
+     "hl": false,
+     "start": 12.12,
+     "end": 12.56
+    },
+    {
+     "text": "الكاميرا",
+     "hl": false,
+     "start": 12.6,
+     "end": 13.04
+    },
+    {
+     "text": "وين",
+     "hl": false,
+     "start": 13.08,
+     "end": 13.28
+    },
+    {
+     "text": "بدك.",
+     "hl": false,
+     "start": 13.387,
+     "end": 13.8
     }
    ],
-   "start": 12.56,
-   "end": 21.91
+   "start": 7.023,
+   "end": 13.969999999999999
   },
   {
-   "chapter": "المتصفح",
-   "title": "Firefox",
-   "accent": "خصوصيتك إلك.",
-   "visual": "browser",
-   "say": "الثانية: *[Firefox|فايرفوكس]*. متصفح من موزيلا، مفتوح المصدر، وفيه *حماية من التتبع* شغّالة من أول ما تنزّله.",
+   "chapter": "التوليد",
+   "title": "نفس الوضعية",
+   "accent": "بالزبط",
+   "visual": "acGen",
+   "say": "وبتضغط توليد، فبتطلع الصورة *بنفس الوضعية بالزبط*.",
    "words": [
     {
-     "text": "الثانية:",
+     "text": "وبتضغط",
      "hl": false,
-     "start": 22.01,
-     "end": 22.773
+     "start": 14.12,
+     "end": 14.72
     },
     {
-     "text": "Firefox.",
+     "text": "توليد،",
+     "hl": false,
+     "start": 14.8,
+     "end": 15.76
+    },
+    {
+     "text": "فبتطلع",
+     "hl": false,
+     "start": 15.84,
+     "end": 16.48
+    },
+    {
+     "text": "الصورة",
+     "hl": false,
+     "start": 16.54,
+     "end": 16.96
+    },
+    {
+     "text": "بنفس",
      "hl": true,
-     "start": 23.06,
-     "end": 23.885
+     "start": 17.04,
+     "end": 17.52
     },
     {
-     "text": "متصفح",
-     "hl": false,
-     "start": 24.76,
-     "end": 25.523
+     "text": "الوضعية",
+     "hl": true,
+     "start": 17.58,
+     "end": 18.08
     },
     {
-     "text": "من",
+     "text": "بالزبط.",
+     "hl": true,
+     "start": 18.14,
+     "end": 18.72
+    }
+   ],
+   "start": 13.969999999999999,
+   "end": 18.917
+  },
+  {
+   "chapter": "المشهد",
+   "title": "مشهد كامل",
+   "accent": "ثلاثي الأبعاد",
+   "visual": "acScene",
+   "say": "وبتبني *مشهد ثلاثي الأبعاد*، بتشيل الخلفية، وبتحوّل الصورة لفيديو.",
+   "words": [
+    {
+     "text": "وبتبني",
      "hl": false,
-     "start": 25.523,
-     "end": 25.66
+     "start": 19.067,
+     "end": 19.84
     },
     {
-     "text": "موزيلا،",
-     "hl": false,
-     "start": 25.66,
-     "end": 26.235
+     "text": "مشهد",
+     "hl": true,
+     "start": 19.92,
+     "end": 20.24
     },
     {
-     "text": "مفتوح",
+     "text": "ثلاثي",
+     "hl": true,
+     "start": 20.304,
+     "end": 20.64
+    },
+    {
+     "text": "الأبعاد،",
+     "hl": true,
+     "start": 20.68,
+     "end": 21.6
+    },
+    {
+     "text": "بتشيل",
      "hl": false,
-     "start": 26.61,
-     "end": 27.11
+     "start": 21.68,
+     "end": 22.0
+    },
+    {
+     "text": "الخلفية،",
+     "hl": false,
+     "start": 22.04,
+     "end": 22.64
+    },
+    {
+     "text": "وبتحوّل",
+     "hl": false,
+     "start": 22.84,
+     "end": 23.52
+    },
+    {
+     "text": "الصورة",
+     "hl": false,
+     "start": 23.58,
+     "end": 23.92
+    },
+    {
+     "text": "لفيديو.",
+     "hl": false,
+     "start": 24.0,
+     "end": 24.48
+    }
+   ],
+   "start": 18.917,
+   "end": 24.917
+  },
+  {
+   "chapter": "السعر",
+   "title": "مجاني",
+   "accent": "ومفتوح المصدر",
+   "visual": "acFree",
+   "say": "ومفتوح المصدر، على ويندوز وماك ولينكس، والتوليد *بأدواتك أو باشتراك*.",
+   "words": [
+    {
+     "text": "ومفتوح",
+     "hl": false,
+     "start": 25.067,
+     "end": 25.68
     },
     {
      "text": "المصدر،",
      "hl": false,
-     "start": 27.123,
-     "end": 27.585
+     "start": 25.744,
+     "end": 26.24
     },
     {
-     "text": "وفيه",
+     "text": "على",
      "hl": false,
-     "start": 27.898,
-     "end": 28.31
+     "start": 26.4,
+     "end": 26.88
     },
     {
-     "text": "حماية",
+     "text": "ويندوز",
+     "hl": false,
+     "start": 26.933,
+     "end": 27.36
+    },
+    {
+     "text": "وماك",
+     "hl": false,
+     "start": 27.52,
+     "end": 28.16
+    },
+    {
+     "text": "ولينكس،",
+     "hl": false,
+     "start": 28.293,
+     "end": 29.04
+    },
+    {
+     "text": "والتوليد",
+     "hl": false,
+     "start": 29.184,
+     "end": 30.0
+    },
+    {
+     "text": "بأدواتك",
      "hl": true,
-     "start": 28.348,
-     "end": 28.91
+     "start": 30.08,
+     "end": 30.8
     },
     {
-     "text": "من",
+     "text": "أو",
      "hl": true,
-     "start": 28.947,
-     "end": 29.148
+     "start": 30.933,
+     "end": 31.2
     },
     {
-     "text": "التتبع",
+     "text": "باشتراك.",
      "hl": true,
-     "start": 29.148,
-     "end": 29.71
-    },
-    {
-     "text": "شغّالة",
-     "hl": false,
-     "start": 29.71,
-     "end": 30.335
-    },
-    {
-     "text": "من",
-     "hl": false,
-     "start": 30.335,
-     "end": 30.485
-    },
-    {
-     "text": "أول",
-     "hl": false,
-     "start": 30.485,
-     "end": 30.822
-    },
-    {
-     "text": "ما",
-     "hl": false,
-     "start": 30.835,
-     "end": 30.973
-    },
-    {
-     "text": "تنزّله.",
-     "hl": false,
-     "start": 30.973,
-     "end": 31.547
+     "start": 31.26,
+     "end": 31.88
     }
    ],
-   "start": 21.91,
-   "end": 32.77
+   "start": 24.917,
+   "end": 32.01
   },
   {
-   "chapter": "تعديل الصور",
-   "title": "GIMP",
-   "accent": "محرر صور ببلاش.",
-   "visual": "layers",
-   "say": "والثالثة: *[GIMP|جيمب]*. محرر صور فيه *طبقات*، وفلاتر، وتعديل ألوان… يعني أغلب اللي بتحتاجه للتصميم، *ببلاش*.",
+   "chapter": "SHARE",
+   "title": "ابعته لصاحبك",
+   "accent": "والرابط بالبايو",
+   "visual": "bio",
+   "direct_link": "https://github.com/storytold/artcraft",
+   "say": "ابعته لصاحبك المصمم. والرابط *بالبايو*.",
    "words": [
     {
-     "text": "والثالثة:",
+     "text": "ابعته",
      "hl": false,
-     "start": 32.87,
-     "end": 33.732
+     "start": 32.16,
+     "end": 32.88
     },
     {
-     "text": "GIMP.",
+     "text": "لصاحبك",
+     "hl": false,
+     "start": 32.92,
+     "end": 33.56
+    },
+    {
+     "text": "المصمم.",
+     "hl": false,
+     "start": 33.6,
+     "end": 34.36
+    },
+    {
+     "text": "والرابط",
+     "hl": false,
+     "start": 34.45,
+     "end": 35.04
+    },
+    {
+     "text": "بالبايو.",
      "hl": true,
-     "start": 33.932,
-     "end": 34.357
-    },
-    {
-     "text": "محرر",
-     "hl": false,
-     "start": 35.245,
-     "end": 35.795
-    },
-    {
-     "text": "صور",
-     "hl": false,
-     "start": 35.795,
-     "end": 36.207
-    },
-    {
-     "text": "فيه",
-     "hl": false,
-     "start": 36.207,
-     "end": 36.482
-    },
-    {
-     "text": "طبقات،",
-     "hl": true,
-     "start": 36.52,
-     "end": 37.082
-    },
-    {
-     "text": "وفلاتر،",
-     "hl": false,
-     "start": 37.495,
-     "end": 38.12
-    },
-    {
-     "text": "وتعديل",
-     "hl": false,
-     "start": 38.42,
-     "end": 39.032
-    },
-    {
-     "text": "ألوان…",
-     "hl": false,
-     "start": 39.057,
-     "end": 39.507
-    },
-    {
-     "text": "يعني",
-     "hl": false,
-     "start": 40.495,
-     "end": 40.882
-    },
-    {
-     "text": "أغلب",
-     "hl": false,
-     "start": 40.895,
-     "end": 41.332
-    },
-    {
-     "text": "اللي",
-     "hl": false,
-     "start": 41.332,
-     "end": 41.532
-    },
-    {
-     "text": "بتحتاجه",
-     "hl": false,
-     "start": 41.557,
-     "end": 42.282
-    },
-    {
-     "text": "للتصميم،",
-     "hl": false,
-     "start": 42.295,
-     "end": 42.982
-    },
-    {
-     "text": "ببلاش.",
-     "hl": true,
-     "start": 43.282,
-     "end": 43.92
+     "start": 35.08,
+     "end": 35.6
     }
    ],
-   "start": 32.77,
-   "end": 45.17
-  },
-  {
-   "chapter": "دورك",
-   "title": "إنت شو بتستخدم؟",
-   "accent": "اكتبها تحت.",
-   "visual": "comment",
-   "say": "جرّبهم… وإذا عندك أداة مجانية ما بتستغني عنها، *اكتبها بالتعليقات*.",
-   "words": [
-    {
-     "text": "جرّبهم…",
-     "hl": false,
-     "start": 45.27,
-     "end": 45.982
-    },
-    {
-     "text": "وإذا",
-     "hl": false,
-     "start": 46.907,
-     "end": 47.32
-    },
-    {
-     "text": "عندك",
-     "hl": false,
-     "start": 47.32,
-     "end": 47.682
-    },
-    {
-     "text": "أداة",
-     "hl": false,
-     "start": 47.682,
-     "end": 48.095
-    },
-    {
-     "text": "مجانية",
-     "hl": false,
-     "start": 48.095,
-     "end": 48.82
-    },
-    {
-     "text": "ما",
-     "hl": false,
-     "start": 48.832,
-     "end": 48.982
-    },
-    {
-     "text": "بتستغني",
-     "hl": false,
-     "start": 48.982,
-     "end": 49.607
-    },
-    {
-     "text": "عنها،",
-     "hl": false,
-     "start": 49.607,
-     "end": 50.007
-    },
-    {
-     "text": "اكتبها",
-     "hl": true,
-     "start": 50.357,
-     "end": 50.87
-    },
-    {
-     "text": "بالتعليقات.",
-     "hl": true,
-     "start": 50.87,
-     "end": 51.695
-    }
-   ],
-   "start": 45.17,
-   "end": 53.78
+   "start": 32.01,
+   "end": 36.4
   }
  ]
 }
