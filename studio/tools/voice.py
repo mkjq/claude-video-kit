@@ -128,13 +128,15 @@ async def edge_segment(text, voice, mp3):
 def eleven_segment(text, voice_id, model, mp3, prev_text, next_text):
     import urllib.request
 
-    body = json.dumps({
+    payload = {
         "text": text,
         "model_id": model,
-        "previous_text": prev_text or None,
-        "next_text": next_text or None,
         "voice_settings": {"stability": 0.4, "similarity_boost": 0.8, "style": 0.35, "use_speaker_boost": True},
-    }).encode()
+    }
+    if model != "eleven_v3":  # request stitching is not offered for eleven_v3
+        payload["previous_text"] = prev_text or None
+        payload["next_text"] = next_text or None
+    body = json.dumps(payload).encode()
     req = urllib.request.Request(
         f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}/with-timestamps?output_format=mp3_44100_128",
         data=body, headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"], "Content-Type": "application/json"})
