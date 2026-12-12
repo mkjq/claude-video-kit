@@ -1,0 +1,29 @@
+# Builds the links hub (links/) and publishes it to the gh-pages branch,
+# which GitHub Pages serves. Runs when links/ changes on main.
+name: links
+on:
+  push:
+    branches: [main]
+    paths: ["links/**", ".github/workflows/links.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: links-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 links/build.py
+      - name: Push to gh-pages
+        run: |
+          cd links/_site
+          git init -q -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Publish links from ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gh-pages
