@@ -125,13 +125,16 @@ async def edge_segment(text, voice, mp3):
     return marks
 
 
-def eleven_segment(text, voice_id, model, mp3, prev_text, next_text):
+DEFAULT_SETTINGS = {"stability": 0.7, "similarity_boost": 0.85, "style": 0.0, "use_speaker_boost": True, "speed": 1.0}
+
+
+def eleven_segment(text, voice_id, model, mp3, prev_text, next_text, settings=None):
     import urllib.request
 
     payload = {
         "text": text,
         "model_id": model,
-        "voice_settings": {"stability": 0.4, "similarity_boost": 0.8, "style": 0.35, "use_speaker_boost": True},
+        "voice_settings": settings or DEFAULT_SETTINGS,
     }
     if model != "eleven_v3":  # request stitching is not offered for eleven_v3
         payload["previous_text"] = prev_text or None
@@ -200,6 +203,33 @@ def main():
         key = os.environ.get("ELEVENLABS_API_KEY")
         vid = script["voice"].get("elevenlabs_voice_id")
         provider = "elevenlabs" if key and vid else "edge"
+        if provider == "elevenlabs" and script["voice"].get("whole_script", True):
+            # One request for the whole script, so pace and accent stay the same throughout.
+            settings = {**DEFAULT_SETTINGS, **script["voice"].get("elevenlabs_settings", {})}
+            model = script["voice"]["elevenlabs_model"]
+            if model == "eleven_v3":
+                settings.pop("speed", None)
+            mp3 = os.path.join(BUILD, "whole.mp3")
+            marks = eleven_segment("\n\n".join(spoken), vid, model, mp3, "", "", settings)
+            run([FF, "-y", "-loglevel", "error", "-i", mp3, "-af", f"adelay={int(LEAD * 1000)}:all=1",
+                 "-ac", "1", "-ar", "44100", voice_out])
+            marks = [(m[0], m[1] + LEAD, m[2] + LEAD) for m in marks]
+            words = align([t for tk in toks for t in tk], marks)
+            i = 0
+            for k, (s, tk) in enumerate(zip(segs, toks)):
+                n = len([t for t in tk if norm(t["spoken"])])
+                w = words[i:i + n]
+                i += n
+                timeline.append({**s, "words": w, "start": 0.0 if k == 0 else w[0]["start"] - 0.15, "end": w[-1]["end"] + 0.25})
+            total = probe(voice_out)
+            for a, b in zip(timeline, timeline[1:]):
+                a["end"] = b["start"]
+            timeline[-1]["end"] = round(total + 0.8, 3)
+            out = {"channel": script["channel"], "provider": provider, "model": model, "settings": settings,
+                   "duration": timeline[-1]["end"], "segments": timeline}
+            json.dump(out, open(TIMELINE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            print(f"provider={provider} whole-script duration={out['duration']:.2f}s")
+            return
         wavs, t0 = [], 0.0
         for i, (s, tk, text) in enumerate(zip(segs, toks, spoken)):
             mp3 = os.path.join(BUILD, f"seg{i}.mp3")
