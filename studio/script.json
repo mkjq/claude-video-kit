@@ -47,8 +47,10 @@
       "accent": "واكتب Astra",
       "visual": "comment",
       "keyword": "Astra",
-      "say": "ابعته لصاحبك اللي بيستخدم شات جي بي تي كل يوم. واكتب *[Astra|أسترا]* بالتعليقات، وببعتلك رابط الإعلان."
+      "say": "ابعته لصاحبك اللي بيستخدم شات جي بي تي كل يوم. واكتب *[Astra|أسترا]* بالتعليقات، وببعتلك الرابط تجرّبه بنفسك.",
+      "direct_link": "https://chatgpt.com"
     }
   ],
-  "comment_keyword": "Astra"
+  "comment_keyword": "Astra",
+  "direct_link": "https://chatgpt.com"
 }
