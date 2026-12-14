@@ -4,49 +4,82 @@
     "edge_voice": "ar-JO-TaimNeural",
     "elevenlabs_voice_id": "wxweiHvoC2r2jFM7mS8b",
     "elevenlabs_model": "eleven_v3",
-    "whole_script": true,
     "elevenlabs_settings": {
       "stability": 1.0,
       "similarity_boost": 0.85,
       "style": 0,
       "use_speaker_boost": true
-    }
+    },
+    "whole_script": true
+  },
+  "direct_link": "https://github.com/storytold/artcraft",
+  "cta": "bio",
+  "link": {
+    "slug": "artcraft",
+    "title": "ArtCraft",
+    "desc": "برنامج مفتوح المصدر للصور والفيديو بالذكاء الاصطناعي: بتوقّف الشخصية وبتحط الكاميرا بإيدك قبل التوليد. على ويندوز وماك ولينكس.",
+    "tags": [
+      "artcraft",
+      "آرت كرافت",
+      "صور بالذكاء الاصطناعي",
+      "فيديو بالذكاء الاصطناعي",
+      "3d",
+      "مفتوح المصدر",
+      "github",
+      "جيت هب",
+      "تصميم"
+    ]
   },
   "segments": [
     {
+      "chapter": "ARTCRAFT",
+      "title": "43 ألف نجمة",
+      "accent": "لبرنامج مجاني",
+      "visual": "acHook",
+      "mode": "dark",
+      "say": "في برنامج مجاني عليه *[43 ألف|ثلاث وأربعين ألف]* نجمة، اسمه *[ArtCraft|آرت كرافت]*."
+    },
+    {
       "chapter": "الفكرة",
-      "title": "ليش تدفع؟",
-      "accent": "والبديل مجاني.",
-      "visual": "price",
-      "say": "كل شهر بتدفع *اشتراكات* على برامج… مع إنه إلها بدائل *مجانية* ومفتوحة المصدر، وبتعمل نفس الشغل. خليني أوريك ثلاثة."
+      "title": "إنت المخرج",
+      "accent": "مش البرومبت",
+      "visual": "acPose",
+      "say": "بدل ما تكتب وتستنّى الحظ، *بتوقّف الشخصية بإيدك*، وبتحط الكاميرا وين بدك.",
+      "mode": "dark"
     },
     {
-      "chapter": "مشغّل الفيديو",
-      "title": "VLC",
-      "accent": "بيشغّل أي إشي.",
-      "visual": "player",
-      "say": "أول وحدة: *[VLC|في إل سي]*. أغلب صيغ الفيديو والصوت بيفتحها مباشرة، بدون ما تنزّل ولا *إضافة*."
+      "chapter": "التوليد",
+      "title": "نفس الوضعية",
+      "accent": "بالزبط",
+      "visual": "acGen",
+      "say": "بتكبس توليد، وبتطلع الصورة *بنفس الوضعية بالزبط*.",
+      "mode": "dark"
     },
     {
-      "chapter": "المتصفح",
-      "title": "Firefox",
-      "accent": "خصوصيتك إلك.",
-      "visual": "browser",
-      "say": "الثانية: *[Firefox|فايرفوكس]*. متصفح من موزيلا، مفتوح المصدر، وفيه *حماية من التتبع* شغّالة من أول ما تنزّله."
+      "chapter": "المشهد",
+      "title": "مشهد كامل",
+      "accent": "ثلاثي الأبعاد",
+      "visual": "acScene",
+      "say": "وبتبني *مشهد ثلاثي الأبعاد*، بتشيل الخلفية، وبتحوّلها لفيديو.",
+      "mode": "dark"
     },
     {
-      "chapter": "تعديل الصور",
-      "title": "GIMP",
-      "accent": "محرر صور ببلاش.",
-      "visual": "layers",
-      "say": "والثالثة: *[GIMP|جيمب]*. محرر صور فيه *طبقات*، وفلاتر، وتعديل ألوان… يعني أغلب اللي بتحتاجه للتصميم، *ببلاش*."
+      "chapter": "السعر",
+      "title": "مجاني",
+      "accent": "ومفتوح المصدر",
+      "visual": "acFree",
+      "say": "ومفتوح المصدر على ويندوز وماك ولينكس، والتوليد *بأدواتك أو باشتراك*.",
+      "mode": "dark"
     },
     {
-      "chapter": "دورك",
-      "title": "إنت شو بتستخدم؟",
-      "accent": "اكتبها تحت.",
-      "visual": "comment",
-      "say": "جرّبهم… وإذا عندك أداة مجانية ما بتستغني عنها، *اكتبها بالتعليقات*."
+      "chapter": "SHARE",
+      "title": "ابعته لصاحبك",
+      "accent": "والرابط بالبايو",
+      "visual": "bio",
+      "direct_link": "https://github.com/storytold/artcraft",
+      "say": "ابعته لصاحبك المصمم، والرابط *بالبايو*.",
+      "mode": "dark"
     }
-  ]
+  ],
+  "accent_color": "#22D3EE"
 }
