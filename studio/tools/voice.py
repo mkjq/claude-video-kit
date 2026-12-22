@@ -143,7 +143,7 @@ def eleven_segment(text, voice_id, model, mp3, prev_text, next_text, settings=No
     req = urllib.request.Request(
         f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}/with-timestamps?output_format=mp3_44100_128",
         data=body, headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"], "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=120) as r:
+    with urllib.request.urlopen(req, timeout=300) as r:
         data = json.loads(r.read())
     with open(mp3, "wb") as f:
         f.write(base64.b64decode(data["audio_base64"]))
@@ -209,11 +209,32 @@ def main():
             model = script["voice"]["elevenlabs_model"]
             if model == "eleven_v3":
                 settings.pop("speed", None)
-            mp3 = os.path.join(BUILD, "whole.mp3")
-            marks = eleven_segment("\n\n".join(spoken), vid, model, mp3, "", "", settings)
-            run([FF, "-y", "-loglevel", "error", "-i", mp3, "-af", f"adelay={int(LEAD * 1000)}:all=1",
-                 "-ac", "1", "-ar", "44100", voice_out])
-            marks = [(m[0], m[1] + LEAD, m[2] + LEAD) for m in marks]
+            # A long script can go in a few requests, each a run of whole segments:
+            # voice.chunk_sizes lists how many segments each request takes.
+            sizes = script["voice"].get("chunk_sizes") or [len(spoken)]
+            if sum(sizes) != len(spoken):
+                sys.exit("voice.chunk_sizes must add up to the number of segments")
+            marks, wavs, t0, i0 = [], [], 0.0, 0
+            for ci, n in enumerate(sizes):
+                mp3 = os.path.join(BUILD, f"whole{ci}.mp3")
+                part = eleven_segment("\n\n".join(spoken[i0:i0 + n]), vid, model, mp3, "", "", settings)
+                i0 += n
+                lead = LEAD if ci == 0 else 0.0
+                filters = ([f"adelay={int(lead * 1000)}:all=1"] if lead else []) + \
+                          ([f"apad=pad_dur={GAP}"] if ci < len(sizes) - 1 else [])
+                wav = os.path.join(BUILD, f"whole{ci}.wav")
+                run([FF, "-y", "-loglevel", "error", "-i", mp3] + (["-af", ",".join(filters)] if filters else [])
+                    + ["-ac", "1", "-ar", "44100", wav])
+                marks += [(m[0], m[1] + t0 + lead, m[2] + t0 + lead) for m in part]
+                wavs.append(wav)
+                t0 += probe(wav)
+            if len(wavs) == 1:
+                shutil.copyfile(wavs[0], voice_out)
+            else:
+                cmd = [FF, "-y", "-loglevel", "error"]
+                for wv in wavs:
+                    cmd += ["-i", wv]
+                run(cmd + ["-filter_complex", f"concat=n={len(wavs)}:v=0:a=1", voice_out])
             words = align([t for tk in toks for t in tk], marks)
             i = 0
             for k, (s, tk) in enumerate(zip(segs, toks)):
